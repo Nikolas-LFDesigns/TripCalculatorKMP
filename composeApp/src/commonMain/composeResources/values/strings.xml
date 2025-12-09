@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name" translatable="false">Trip Calculator</string>
+    <string name="trip_type_soko">Soko</string>
+    <string name="trip_type_train">Train</string>
+    <string name="trip_type_custom">Custom</string>
+    <string name="trip_price" translatable="false">RSD %1$d</string>
+    <string name="button_add">Add</string>
+    <string name="total_price">Total amount: %1$d</string>
+    <string name="trip_summary_price">Currently spent: %1$d RSD</string>
+    <string name="no_trips">No trips in current month</string>
+    <string name="remove">Remove</string>
+    <string name="cancel">Cancel</string>
+    <string name="choose_date">Select date</string>
+    <string name="undo_title">Trip was deleted</string>
+    <string name="undo_action">Restore</string>
+    <string name="ok">OK</string>
+</resources>

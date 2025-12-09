@@ -1,0 +1,22 @@
+CREATE TABLE StoredTrip (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    price INTEGER NOT NULL,
+    timestamp INTEGER NOT NULL
+);
+
+insertTrip:
+INSERT INTO StoredTrip(price, timestamp) VALUES ?;
+
+selectSummaryPriceForDates:
+SELECT SUM(price) FROM StoredTrip
+WHERE timestamp BETWEEN :startDay AND :endDay
+ORDER BY timestamp ASC;
+
+selectTripsForDates:
+SELECT * FROM StoredTrip
+WHERE timestamp BETWEEN :startDay AND :endDay
+ORDER BY timestamp DESC;
+
+deleteTrip:
+DELETE FROM StoredTrip
+WHERE id = :id;

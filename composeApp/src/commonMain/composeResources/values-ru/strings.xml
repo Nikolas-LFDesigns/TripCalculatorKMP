@@ -1,0 +1,14 @@
+<resources>
+    <string name="trip_type_soko">Соко</string>
+    <string name="trip_type_train">Электричка</string>
+    <string name="trip_type_custom">Особая</string>
+    <string name="button_add">Добавить</string>
+    <string name="total_price">К добавлению: %1$d</string>
+    <string name="trip_summary_price">Потрачено: %1$d RSD</string>
+    <string name="no_trips">Нет поездок в текущем месяце</string>
+    <string name="remove">Удалить</string>
+    <string name="choose_date">Выберите дату</string>
+    <string name="cancel">Отмена</string>
+    <string name="undo_title">Поездка удалена</string>
+    <string name="undo_action">Отмена</string>
+</resources>
