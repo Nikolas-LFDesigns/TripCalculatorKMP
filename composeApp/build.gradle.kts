@@ -174,6 +174,7 @@ sqldelight {
             generateAsync.set(true)
         }
     }
+    linkSqlite = true
 }
 
 fun isTestingTask(name: String) = name.endsWith("Test")
