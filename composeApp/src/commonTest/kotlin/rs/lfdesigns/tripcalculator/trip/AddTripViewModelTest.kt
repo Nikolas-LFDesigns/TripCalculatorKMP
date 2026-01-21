@@ -50,7 +50,6 @@ class AddTripViewModelTest {
     fun addTrip() = runTest {
         everySuspend { tripRepository.addTrip(TRIP) } calls  {
             assertEquals(AddTripState.Loading, viewModel.uiState.value)
-            Job() // just do something instead of actual call.
         }
 
         viewModel.addTrip(TRIP)

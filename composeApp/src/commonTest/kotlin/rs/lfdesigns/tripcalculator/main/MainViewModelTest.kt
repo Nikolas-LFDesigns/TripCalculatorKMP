@@ -155,7 +155,7 @@ class MainViewModelTest {
 
     @Test
     fun removeTrip() {
-        everySuspend { tripRepository.removeTrip(TRIP) } calls { Job() }
+        everySuspend { tripRepository.removeTrip(TRIP) } calls { }
 
         mainViewModel.removeTrip(TRIP)
 
@@ -164,7 +164,7 @@ class MainViewModelTest {
 
     @Test
     fun restoreTrip() {
-        everySuspend { tripRepository.addTrip(TRIP) } calls { Job() }
+        everySuspend { tripRepository.addTrip(TRIP) } calls { }
 
         mainViewModel.restoreTrip(TRIP)
 

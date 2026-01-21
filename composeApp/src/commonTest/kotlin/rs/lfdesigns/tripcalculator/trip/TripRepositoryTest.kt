@@ -1,12 +1,10 @@
 package trip
 
 import dev.mokkery.MockMode
-import dev.mokkery.answering.calls
 import dev.mokkery.answering.returns
 import dev.mokkery.everySuspend
 import dev.mokkery.mock
 import dev.mokkery.verifySuspend
-import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.first
@@ -47,7 +45,6 @@ class TripRepositoryTest {
 
         tripRepository = TripRepository(
             applicationDatabase,
-            CoroutineScope(testDispatcher),
             testDispatcher
         )
     }
